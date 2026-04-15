@@ -1,0 +1,50 @@
+body {
+    background-color: rgb(225, 225, 225);
+    font-family: "Inter", Helvetica, Arial, sans-serif;
+}
+h1, h2, h3 {
+    font-family: "Poppins", Helvetica, Arial, sans-serif;
+}
+
+h1 {
+    font-size: 32px;
+    text-align: center;
+}
+
+h2 {
+    font-size: 28px;
+}
+
+h3 {
+    font-size: 24px;
+}
+
+.container {
+    max-width: 768px;
+    margin: 0px auto;
+    background-color: #f8f8f8;
+    padding: 20px;
+}
+
+p {
+    line-height:1.6 ;
+    text-indent: 40px;
+}
+
+button {
+    all: unset;
+    background-color: #b3ddf4;
+    padding: 10px 20px;
+    border-radius: 4px;
+    font-family: "Poppins", Helvetica, Arial, sans-serif;
+    border: 2px solid #b3ddf4;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+button:hover {
+    background-color:#80c9f0
+}
+
+
+ 
