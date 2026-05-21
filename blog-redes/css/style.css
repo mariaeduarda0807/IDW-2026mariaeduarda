@@ -6,17 +6,17 @@
 
 body {
     font-family: 'Inter', sans-serif;
-    background: #0e0e0e;
+    background: #dbc9e5;
     color: #ffffff;
     min-height: 100vh;
 }
 
 :root {
-    --color-bg: #0e0e0e;
-    --color-surface: rgba(26, 25, 25, 0.80);
-    --color-primary: #a3a6ff;
+    --color-bg: #181818;
+    --color-surface: rgba(0, 0, 0, 0.8);
+    --color-primary: #a1a3e9;
     --color-text: #ffffff;
-    --color-text-muted: #adaaaa;
+    --color-text-muted: #e3f1f7;
 
     --nav-height: 64px;
     --nav-padding: 2rem;
