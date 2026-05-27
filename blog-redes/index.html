@@ -11,6 +11,7 @@
     <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet">
     <link rel="stylesheet" href="css/style.css">
 </head>
+<body>
 <header class="site-header">
 <nav class="nav-inner">
 
@@ -32,10 +33,21 @@
     </button>
     </div>
 
+    <button class="btn-hamburger">
+        <span class="material-symbols-outlined">menu</span>
+    </button>
+
 </nav>
 </header>
-
-<body>
     
+<script>
+    let menu = document.querySelector(".btn-hamburger");
+    let nav = document.querySelector(".nav-inner");
+    
+    menu.addEventListener("click", () => {}); {
+        nav.classList.toggle("open");
+};
+</script>
+
 </body>
 </html>
