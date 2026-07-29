@@ -20,6 +20,14 @@ min-height: 100vh;
 
 --nav-height: 64px;
 --nav-padding: 2rem;
+--base-font: "Inter", sans-serif;
+--max-width-nav: 1400px;
+--max-width-content: 1280px;
+--border-radius: 0.5rem;
+
+--color-border: rgba(72, 72, 71, 0.3);
+--color-divisor: rgba(72, 72, 71, 0.15);
+
 }
 
 body {
@@ -39,6 +47,8 @@ align-items: center;
 justify-content: space-between;
 height: 100%;
 padding: 0 var(--nav-padding);
+width: var(--max-width-nav);
+margin: 0 auto;
 }
 
 .nav-links {
